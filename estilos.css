@@ -60,9 +60,11 @@ footer{
     justify-content: center;
     align-items: center;
     margin-top: 20px;
+    padding-left: 120px;
 }
 .contenedor_header img{
-    width: 400px;
+    padding-right: 30px;
+    width: 420px
 }
 .textos_header h1{
     font-size: 60px;
@@ -438,21 +440,21 @@ footer{
 .faq-item.active .faq-desplegar{
     transform: rotate(45deg);
 }
-.contacto{
+.Contacto{
     height: 600px;
     background-image: url(imagenes/Mass\ Circles.svg);
     width: 100%;
     margin: 0 auto;
 }
 
-.contacto h2{
+.Contacto h2{
     font-size: 36px;
     font-weight: 600;
     text-align: center;
     color: white;
 }
 
-.contacto p{
+.Contacto p{
     color: white;
     font-weight: 300;
     font-size: 16px;
@@ -606,3 +608,11 @@ footer{
     padding: 20px 0 0 0;
 }
 
+.Demo{
+    background-color: #178aad;
+    padding: 10px 15px ;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #ffffff !important ;
+    font-weight: 600;
+}
